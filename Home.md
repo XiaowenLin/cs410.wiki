@@ -1,3 +1,8 @@
+# Scenario
+1. When I try to find a restaurant with a good flavour, I can only filter the results with average rating of the restaurant, which also considers service, and etc.  
+2. When I try to read reviews about a restaurant for its flavour, I have to manually go through the reviews to find it. 
+
+
 
 *     What is exactly the function of the tool that you would like to develop?
 *     Is the envisioned tool really useful? Who will benefit from such a tool? Note that the usefulness of the tool is the most important grading factor for practical projects, so make sure that you invest your effort on developing a really useful tool that you can list on your CV. It’s fine if the tool is a very specialized tool, or only useful for a few people.
