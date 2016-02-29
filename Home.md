@@ -5,12 +5,9 @@
 # Features
 The scope of this project will be limited to restaurants as a pilot.  
 1. Pre-process the data to understand what are the major aspects of a restaurants that would be users' top concerns.  
-
 2. Decompose the rating a user given to a restaurant to different aspects of the restaurants, like service, flavour, location, and etc. And regenerate the rating for different aspects of the restaurant.  
-
 3. Retrieve most relevant reviews given user's query.  
-
-4. All these will be provided as an online service that is mobile compatible.   
+4. All these will be provided as an online service that is mobile compatible.
 
 # Version Control
 http://nvie.com/posts/a-successful-git-branching-model/  
