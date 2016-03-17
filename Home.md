@@ -12,9 +12,3 @@ The scope of this project will be limited to restaurants as a pilot.
 # Version Control
 http://nvie.com/posts/a-successful-git-branching-model/  
 Please only commit to `develop` before consensus. `master` branch only keeps commits that is ready to release. 
-
-# todo list
-1. learn basics of lucene  
-2. share yelp dataset  
-3. divide the search engine engineering work if needed  
-4. front end (aaron?)
