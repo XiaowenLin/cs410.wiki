@@ -35,5 +35,5 @@
 7. You can edit now IndexFiles.java (and/or other) files and run again
 
 ## lucene tutorial
-http://www.lucenetutorial.com/lucene-in-5-minutes.html
+http://www.lucenetutorial.com/lucene-in-5-minutes.html  
 http://www.tutorialspoint.com/lucene/
