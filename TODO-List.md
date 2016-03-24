@@ -37,3 +37,7 @@
 ## lucene tutorial
 http://www.lucenetutorial.com/lucene-in-5-minutes.html  
 http://www.tutorialspoint.com/lucene/
+
+## deep learning for NLP
+http://cs224d.stanford.edu/syllabus.html  
+learn DP NLP in order to have sophisticated search, such as "tasty restaurant" (Xiaowen)
