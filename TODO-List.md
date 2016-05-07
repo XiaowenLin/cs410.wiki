@@ -41,3 +41,11 @@ http://www.tutorialspoint.com/lucene/
 ## deep learning for NLP
 http://cs224d.stanford.edu/syllabus.html  
 learn DP NLP in order to have sophisticated search, such as "tasty restaurant" (Xiaowen)
+
+## integration of java and python  
+http://www.jython.org/jythonbook/en/1.0/Scripting.html  
+http://stackoverflow.com/questions/32264399/jython-for-java-with-textblob  
+
+## textblob
+https://pypi.python.org/pypi/textblob  
+spelling correction, wordnet, sentiment analysis
