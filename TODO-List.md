@@ -55,3 +55,8 @@ spelling correction, wordnet, sentiment analysis
 2. user enter query -> remove topwords -> synset -> for each elem in synset: retrieve top 10 docs -> merge them into one ranking  
 3. sentiment ranking: use the results from step 2. apply sentiment analysis to get sentiment score for each.  
 4. return result to user ranked by sentiment score. user can switch to ranking by relevance. 
+
+## extra feature: flavor classification  
+classify the restaurants by flavor? and rank these restaurants within. 
+
+## extra feature: "good for" classification  
