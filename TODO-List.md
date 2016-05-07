@@ -49,3 +49,9 @@ http://stackoverflow.com/questions/32264399/jython-for-java-with-textblob
 ## textblob
 https://pypi.python.org/pypi/textblob  
 spelling correction, wordnet, sentiment analysis
+
+## search algorithm  
+1. location indexing: use location to filter the docs. we need to build index for location for this.   
+2. user enter query -> remove topwords -> synset -> for each elem in synset: retrieve top 10 docs -> merge them into one ranking  
+3. sentiment ranking: use the results from step 2. apply sentiment analysis to get sentiment score for each.  
+4. return result to user ranked by sentiment score. user can switch to ranking by relevance. 
